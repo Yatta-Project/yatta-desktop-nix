@@ -1,0 +1,153 @@
+{
+  "nodes": {
+    "gala": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797769282,
+        "narHash": "sha256-9PbT6RblMQzt1c6ePsFyi7clOLAT7uHdP2gLtvt+6tA=",
+        "owner": "Yatta-Project",
+        "repo": "gala",
+        "rev": "4b696550cdc0d0fdbebd10d20cb562c77e54a5cd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Yatta-Project",
+        "ref": "yatta",
+        "repo": "gala",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "panel-datetime": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797769264,
+        "narHash": "sha256-i0tT/wMA7ftdX3Q5wyg4pd10kximf3OGOCmWCKaFLzM=",
+        "owner": "Yatta-Project",
+        "repo": "panel-datetime",
+        "rev": "b35345f8caeef77829bf926585253dad2cdf1e33",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Yatta-Project",
+        "ref": "yatta",
+        "repo": "panel-datetime",
+        "type": "github"
+      }
+    },
+    "panel-keyboard": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797769264,
+        "narHash": "sha256-7U34a2B1dCmnrjXG1aKqILOagNscxpVxP637hjy9HJw=",
+        "owner": "Yatta-Project",
+        "repo": "panel-keyboard",
+        "rev": "018d95fa2dba5b5064db5f016b26c4829de7300f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Yatta-Project",
+        "ref": "yatta",
+        "repo": "panel-keyboard",
+        "type": "github"
+      }
+    },
+    "poisk": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797769247,
+        "narHash": "sha256-gjqDeShktj+IdCvyo4JNaOgT7/u8imkm3RiwP7j/LKM=",
+        "owner": "Yatta-Project",
+        "repo": "poisk",
+        "rev": "3dc0bf29fbb614fcac83b60f6f5068b4cddb0e3b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Yatta-Project",
+        "ref": "main",
+        "repo": "poisk",
+        "type": "github"
+      }
+    },
+    "quick-settings": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797769282,
+        "narHash": "sha256-NTaAGIJOVa9oyx//rQD/pcqzOsnPIlKaaO1kSOEi2SU=",
+        "owner": "Yatta-Project",
+        "repo": "quick-settings",
+        "rev": "2f31085349b7605dffaae341eeeccd2e4a0817ea",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Yatta-Project",
+        "ref": "yatta",
+        "repo": "quick-settings",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "gala": "gala",
+        "nixpkgs": "nixpkgs",
+        "panel-datetime": "panel-datetime",
+        "panel-keyboard": "panel-keyboard",
+        "poisk": "poisk",
+        "quick-settings": "quick-settings",
+        "settings-desktop": "settings-desktop",
+        "wingpanel": "wingpanel"
+      }
+    },
+    "settings-desktop": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797769282,
+        "narHash": "sha256-aLAFMeApihzOx8Kbe33MYbjV2KF2MmFcQsUfTpeVnF4=",
+        "owner": "Yatta-Project",
+        "repo": "settings-desktop",
+        "rev": "3edff51072067f4b788129d7f932c7de1f2c8549",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Yatta-Project",
+        "ref": "yatta",
+        "repo": "settings-desktop",
+        "type": "github"
+      }
+    },
+    "wingpanel": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797769263,
+        "narHash": "sha256-QduF8QGu4WXu7LqK50Wc0PBkh1zNvbmT13xU8fW5ZgE=",
+        "owner": "Yatta-Project",
+        "repo": "wingpanel",
+        "rev": "13e6f8cbb0be38d3f3dfc20406da8a391c3827c3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Yatta-Project",
+        "ref": "yatta",
+        "repo": "wingpanel",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

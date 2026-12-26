@@ -87,11 +87,11 @@
     "quick-settings": {
       "flake": false,
       "locked": {
-        "lastModified": 1797769282,
-        "narHash": "sha256-NTaAGIJOVa9oyx//rQD/pcqzOsnPIlKaaO1kSOEi2SU=",
+        "lastModified": 1798279854,
+        "narHash": "sha256-tE1+AxopNMwzhnONyFq0sWepGQ/djXSNMt6Apjo9HYo=",
         "owner": "Yatta-Project",
         "repo": "quick-settings",
-        "rev": "2f31085349b7605dffaae341eeeccd2e4a0817ea",
+        "rev": "77b909ad67d0308d899a2d0829cb15ddf0c536a3",
         "type": "github"
       },
       "original": {
